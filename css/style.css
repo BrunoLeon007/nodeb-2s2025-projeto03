@@ -4,6 +4,7 @@
     margin: 0;
     padding: 0;/* espaçamento interno*/
     box-sizing: border-box;
+    flex-direction: row-reverse;
 }
 
 /* 2. Definição das configurações globais*/
@@ -39,4 +40,28 @@ body {
     width: 200px;
     height: 200px;
     object-fit: cover;
+}
+
+.post-content{
+    padding: 20px;/*O padding é aplicado para dar espaço interno ao texto, afetandp apenas o conteudo e não a imagem*/
+}
+
+.post-title {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.post-excerpt {
+    margin-bottom: 0;
+    color: #718096;
+    line-height: 1.6;
+
+}
+
+@media  screen and(max-widht: 500px) {
+ .post-card{
+    flex-direction: column;
+ }
+    
 }
